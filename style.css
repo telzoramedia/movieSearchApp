@@ -1,0 +1,99 @@
+:root {
+    --bg: #111827;
+    --card: #1f2937;
+    --text: #f9fafb;
+    --accent: #2563eb;
+  }
+  
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  header {
+    text-align: center;
+    padding: 20px;
+    background: var(--card);
+  }
+  
+  .search-box {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .search-box input {
+    width: 60%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px 0 0 8px;
+    font-size: 1rem;
+    outline: none;
+  }
+  
+  .search-box button {
+    padding: 10px 20px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+  }
+  
+  .search-box button:hover {
+    background: #1d4ed8;
+  }
+  
+  main {
+    flex: 1;
+    padding: 20px;
+  }
+  
+  .movie-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .movie-card {
+    background: var(--card);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    padding: 10px;
+    transition: transform 0.2s;
+  }
+  
+  .movie-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .movie-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  
+  .movie-card h2 {
+    font-size: 1.1rem;
+    margin: 10px 0 5px;
+  }
+  
+  .movie-card p {
+    font-size: 0.9rem;
+    color: #9ca3af;
+  }
+  
+  footer {
+    background: var(--card);
+    text-align: center;
+    padding: 10px;
+    font-size: 0.8rem;
+  }
+  
